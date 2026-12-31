@@ -1,2 +1,1 @@
-claude
-/install-github-app
+claude/install-github-app
