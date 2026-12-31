@@ -1,0 +1,2 @@
+claude
+/install-github-app
